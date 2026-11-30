@@ -33,6 +33,37 @@ export const spotsData: TownRegisteredSitesData = {
     "spots": [
       {
         "isNew": "new",
+        "name": "luckyスマイルNico",
+        "url": "https://luckysmile-nico.com/",
+        "subtitle": "旭川の占い師 山中綾子（Nico）｜luckyスマイルNico",
+        "description": "旭川市を拠点に活動する占い師・山中綾子（Nico）の公式サイトです。タロット、数秘術（ナンバロジー）、西洋占星術、オラクルカードで鑑定しています。「怖くない、笑える占い師」がモットーで、初めての方にも分かりやすくお伝えします。対面（旭川市内）とZoomオンラインに対応。ご予約・お問い合わせは公式LINEからのみ受け付けています。",
+        "tags": [
+          "luckyスマイルNico",
+          "山中綾子",
+          "怖くない笑える占い師",
+          "運命を動かす言葉",
+          "旭川",
+          "北海道",
+          "対面鑑定",
+          "タロット占い",
+          "数秘術",
+          "ナンバロジー",
+          "西洋占星術",
+          "オラクルカード",
+          "今日の1枚",
+          "今日のメッセージ",
+          "占い初心者歓迎",
+          "優しい",
+          "前向きになれる",
+          "笑顔になれる",
+          "オンライン",
+          "Zoom",
+          "全国対応"
+        ],
+        "image": "luckysmile-nico.com.avif"
+      },
+      {
+        "isNew": "old",
         "name": "ルナ宵町",
         "url": "https://uranai-luna.com/",
         "subtitle": "復縁・恋愛の悩みに強い占い師を、動画を見てから選べます",
@@ -202,7 +233,7 @@ export const spotsData: TownRegisteredSitesData = {
     "bgGradient": "from-emerald-500 to-teal-600",
     "spots": [
       {
-        "isNew": "new",
+        "isNew": "old",
         "name": "THEM 前島気功療法センター",
         "url": "https://them335.com/",
         "subtitle": "横浜の気功・脳内トリートメント｜前島気功療法センター",
@@ -230,7 +261,7 @@ export const spotsData: TownRegisteredSitesData = {
         "image": "them335.com.avif"
       },
       {
-        "isNew": "new",
+        "isNew": "old",
         "name": "ダンススタジオ ベアーレ",
         "url": "https://www.dance-bearle.com/",
         "subtitle": "社交ダンス＆BTS（ボディトランクスイッチ） 美と健康で人生豊かに★",
@@ -311,7 +342,7 @@ export const spotsData: TownRegisteredSitesData = {
     "bgGradient": "from-amber-500 to-orange-600",
     "spots": [
       {
-        "isNew": "new",
+        "isNew": "old",
         "name": "kalinart",
         "url": "https://kalinart.base.shop/",
         "subtitle": "あなたの願いにそっと寄り添う、特別なマスコット「Kana-L（カナエル）」",
@@ -390,7 +421,7 @@ export const spotsData: TownRegisteredSitesData = {
     "bgGradient": "from-rose-500 to-pink-600",
     "spots": [
       {
-        "isNew": "new",
+        "isNew": "old",
         "name": "ろぉたすりっぷる",
         "url": "https://lotusripple.wpx.jp/",
         "subtitle": "意識の覚醒　ソウルガイド花和（はな）",
@@ -407,7 +438,7 @@ export const spotsData: TownRegisteredSitesData = {
         "image": "lotusripple.wpx.jp.avif"
       },
       {
-        "isNew": "new",
+        "isNew": "old",
         "name": "ミラクルアカデミー",
         "url": "http://www.eonet.ne.jp/~miracles/",
         "subtitle": "神戸・板宿で人生の転機をサポート。実力派カウンセラーによるスピリチュアル＆講座。",
@@ -429,7 +460,7 @@ export const spotsData: TownRegisteredSitesData = {
         "image": "www.eonet.ne.jp_~miracles.avif"
       },
       {
-        "isNew": "new",
+        "isNew": "old",
         "name": "一樂 迦哩無 公式サイト",
         "url": "https://kalina-ichiraku.com/",
         "subtitle": "",

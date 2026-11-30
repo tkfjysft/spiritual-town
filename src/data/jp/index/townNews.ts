@@ -20,6 +20,14 @@ export const townNewsData: TownNewsData = {
   "subtitle": "「スピリチュアルタウン」にご登録いただいた、今話題の素敵なおすすめウェブサイトをご紹介します。",
   "items": [
 	{
+      "date": "2026/12/1",
+      "name": "「luckyスマイルNico」様にご登録いただきました。",
+	  "siteName": "luckyスマイルNico",
+      "description": "旭川市を拠点に活動する占い師・山中綾子（Nico）の公式サイトです。タロット、数秘術（ナンバロジー）、西洋占星術、オラクルカードで鑑定しています。「怖くない、笑える占い師」がモットーで、初めての方にも分かりやすくお伝えします。対面（旭川市内）とZoomオンラインに対応。ご予約・お問い合わせは公式LINEからのみ受け付けています。",
+      "image": "/thum/luckysmile-nico.com.avif",
+      "url": "https://luckysmile-nico.com/"
+    },
+	{
       "date": "2026/8/9",
       "name": "「ルナ宵町」様にご登録いただきました。",
 	  "siteName": "ルナ宵町",
