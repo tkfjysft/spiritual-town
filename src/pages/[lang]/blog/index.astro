@@ -6,7 +6,10 @@ import Layout from '@/layouts/Layout.astro';
 // microCMSからブログ記事一覧を取得
 const response = await client.get<BlogResponse>({
   endpoint: 'spitown-blog',
-  queries: { orders: '-date' }, // 日付の新しい順に並び替え
+  queries: { 
+    orders: '-date', // 日付の新しい順に並び替え
+    limit: 100 // 100件まで取得するように指定
+  },
 });
 
 const blogs = response.contents;
