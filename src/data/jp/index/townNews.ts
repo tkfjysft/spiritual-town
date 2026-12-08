@@ -69,19 +69,27 @@ export const townNewsData: TownNewsData = {
     },
     {
       "date": "2026/7/14",
-      "name": "「一樂 迦哩無 公式サイト」様が参加しました",
-	  "siteName": "一樂 迦哩無 公式サイト",
+      "name": "「西宮 あすか 公式サイト」様が参加しました",
+	  "siteName": "西宮 あすか 公式サイト",
       "description": "高次元のエネルギーと繋がる、ライトワーカー・一樂迦哩無様の公式ポータルサイトです。スピリチュアルセッションや遠隔ヒーリングをはじめ、魂を癒やすオリジナルアートやフィギュアの制作、ライトワーカーのためのサポート情報など、癒やしと創造性に満ちた世界をお届けしています。",
-      "image": "/thum/kalina-ichiraku.com.avif",
-      "url": "https://kalina-ichiraku.com/"
+      "image": "/thum/asuka-nishimiya.com.avif",
+      "url": "https://asuka-nishimiya.com/"
     },
     {
       "date": "2026/7/14",
-      "name": "「Kalinart」様が参加しました",
-	  "siteName": "Kalinart",
-      "description": "パステルカラーのポップで可愛い世界観が広がる「kalinart」のショップです。お願い事を書いてそばに置いておくだけで、日々の暮らしにそっと癒やしとポジティブなエネルギーを届けてくれます。見ているだけで心がときめく、特別なスピリチュアル・アイテムをお探しの方におすすめです。",
-      "image": "/thum/kalinart.base.shop.avif",
-      "url": "https://kalinart.base.shop/"
+      "name": "「ASUKARTE（アスカルテ）」様が参加しました",
+	  "siteName": "ASUKARTE",
+      "description": "「ASUKARTE（アスカルテ）」のショップです。お願い事を書いてそばに置いておくだけで、日々の暮らしにそっと癒やしとポジティブなエネルギーを届けてくれます。見ているだけで心がときめく、特別なスピリチュアル・アイテムをお探しの方におすすめです。Kana-L(カナエル)とは、「あなたの願いを叶えるマスコット」です。スピリチュアルアーティストの西宮あすかが源(みなもと)と繋がり、手作りしました。※「源」とはワンネス、万物の生まれる根源的な中心です。",
+      "image": "/thum/asukarte.stores.jp.avif",
+      "url": "https://asukarte.stores.jp/"
     }
+    // {
+    //   "date": "2026/7/14",
+    //   "name": "「Kalinart」様が参加しました",
+	//   "siteName": "Kalinart",
+    //   "description": "パステルカラーのポップで可愛い世界観が広がる「kalinart」のショップです。お願い事を書いてそばに置いておくだけで、日々の暮らしにそっと癒やしとポジティブなエネルギーを届けてくれます。見ているだけで心がときめく、特別なスピリチュアル・アイテムをお探しの方におすすめです。",
+    //   "image": "/thum/kalinart.base.shop.avif",
+    //   "url": "https://kalinart.base.shop/"
+    // }
   ]
 };

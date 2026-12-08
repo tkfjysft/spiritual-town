@@ -343,16 +343,16 @@ export const spotsData: TownRegisteredSitesData = {
     "spots": [
       {
         "isNew": "old",
-        "name": "kalinart",
-        "url": "https://kalinart.base.shop/",
+        "name": "ASUKARTE（アスカルテ）",
+        "url": "https://asukarte.stores.jp/",
         "subtitle": "あなたの願いにそっと寄り添う、特別なマスコット「Kana-L（カナエル）」",
-        "description": "パステルカラーのポップで可愛い世界観が広がる「kalinart」のショップです。お願い事を書いてそばに置いておくだけで、日々の暮らしにそっと癒やしとポジティブなエネルギーを届けてくれます。見ているだけで心がときめく、特別なスピリチュアル・アイテムをお探しの方におすすめです。Kana-L(カナエル)とは、「あなたの願いを叶えるマスコット」です。スピリチュアルアーティストの一樂迦哩無(いちらくかりな)が源(みなもと)と繋がり、手作りしました。※「源」とはワンネス、万物の生まれる根源的な中心です。",
+        "description": "「ASUKARTE（アスカルテ）」のショップです。お願い事を書いてそばに置いておくだけで、日々の暮らしにそっと癒やしとポジティブなエネルギーを届けてくれます。見ているだけで心がときめく、特別なスピリチュアル・アイテムをお探しの方におすすめです。Kana-L(カナエル)とは、「あなたの願いを叶えるマスコット」です。スピリチュアルアーティストの西宮あすかが源(みなもと)と繋がり、手作りしました。※「源」とはワンネス、万物の生まれる根源的な中心です。",
         "tags": [
           "Kana-L",
           "カナエル",
           "願いを叶える"
         ],
-        "image": "kalinart.base.shop.avif"
+        "image": "asukarte.stores.jp.avif"
       },
       {
         "isNew": "old",
@@ -461,15 +461,15 @@ export const spotsData: TownRegisteredSitesData = {
       },
       {
         "isNew": "old",
-        "name": "一樂 迦哩無 公式サイト",
-        "url": "https://kalina-ichiraku.com/",
+        "name": "西宮 あすか 公式サイト",
+        "url": "https://asuka-nishimiya.com/",
         "subtitle": "",
         "description": "高次元のエネルギーと繋がる、ライトワーカー・一樂迦哩無様の公式ポータルサイトです。スピリチュアルセッションや遠隔ヒーリングをはじめ、魂を癒やすオリジナルアートやフィギュアの制作、ライトワーカーのためのサポート情報など、癒やしと創造性に満ちた世界をお届けしています。「みんなが自分の個性を発揮して、自由に生きてほしい」そんな想いで、この活動を始めました。一人でも多くの人が、楽しく軽やかに人生を送れるその一助となれば幸いです。",
         "tags": [
           "創作",
           "ワーカー"
         ],
-        "image": "kalina-ichiraku.com.avif"
+        "image": "asuka-nishimiya.com.avif"
       }
     ]
   },
