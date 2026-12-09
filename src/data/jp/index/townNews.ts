@@ -20,6 +20,14 @@ export const townNewsData: TownNewsData = {
   "subtitle": "「スピリチュアルタウン」にご登録いただいた、今話題の素敵なおすすめウェブサイトをご紹介します。",
   "items": [
 	{
+      "date": "2026/12/9",
+      "name": "「カフェ じぇみに」様にご登録いただきました。",
+	  "siteName": "カフェ じぇみに",
+      "description": "千葉県松戸市の占いサロン「カフェ じぇみに」。開運プロデューサー・鑑定士 秀斗が、算命学・九星方位気学・手相・神通力（霊感）を組み合わせた鑑定を行っています。完全予約制で、落ち着いた空間でじっくりとお話を伺います。東京スピフェス等のイベントにも出展しています。",
+      "image": "/thum/cafegemini07.avif",
+      "url": "https://cafegemini07.wixsite.com/home/"
+    },
+	{
       "date": "2026/12/1",
       "name": "「luckyスマイルNico」様にご登録いただきました。",
 	  "siteName": "luckyスマイルNico",

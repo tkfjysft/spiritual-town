@@ -33,6 +33,32 @@ export const spotsData: TownRegisteredSitesData = {
     "spots": [
       {
         "isNew": "new",
+        "name": "カフェ じぇみに",
+        "url": "https://cafegemini07.wixsite.com/home",
+        "subtitle": "千葉県松戸市の占いサロン「カフェ じぇみに」",
+        "description": "千葉県松戸市の占いサロン「カフェ じぇみに」。開運プロデューサー・鑑定士 秀斗が、算命学・九星方位気学・手相・神通力（霊感）を組み合わせた鑑定を行っています。完全予約制で、落ち着いた空間でじっくりとお話を伺います。東京スピフェス等のイベントにも出展しています。",
+        "tags": [
+          "千葉県",
+          "松戸市",
+          "松戸占い",
+          "千葉占い",
+          "算命学",
+          "九星方位気学",
+          "手相",
+          "手相鑑定",
+          "霊感",
+          "神通力",
+          "開運",
+          "サロン",
+          "完全予約制",
+          "東京スピフェス",
+          "スピリチュアルイベント",
+          "ライトワーカー"
+        ],
+        "image": "cafegemini07.avif"
+      },
+      {
+        "isNew": "new",
         "name": "luckyスマイルNico",
         "url": "https://luckysmile-nico.com/",
         "subtitle": "旭川の占い師 山中綾子（Nico）｜luckyスマイルNico",
