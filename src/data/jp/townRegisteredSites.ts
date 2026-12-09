@@ -49,7 +49,7 @@ export const spotsData: TownRegisteredSitesData = {
           "霊感",
           "神通力",
           "開運",
-          "サロン",
+          "占いサロン",
           "完全予約制",
           "東京スピフェス",
           "スピリチュアルイベント",
