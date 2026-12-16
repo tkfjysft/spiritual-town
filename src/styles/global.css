@@ -14,3 +14,79 @@ html {
   scroll-behavior: smooth;
 }
 
+
+
+@keyframes heroFadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes auraDriftA {
+    0%, 100% {
+      transform: translate(0, 0) scale(0.5);
+    }
+    50% {
+      transform: translate(48px, -32px) scale(1.5);
+    }
+  }
+
+  @keyframes auraDriftB {
+    0%, 100% {
+      transform: translate(0, 0) scale(0.5);
+    }
+    50% {
+      transform: translate(-30px, 24px) scale(1.5);
+    }
+  }
+
+  @keyframes starTwinkle {
+    0%, 100% {
+      opacity: 0.15;
+      transform: scale(0.8) rotate(0deg);
+    }
+    50% {
+      opacity: 0.95;
+      transform: scale(1.2) rotate(12deg);
+    }
+  }
+
+  .hero-fade-up {
+    animation: heroFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .hero-aura-1 { animation: auraDriftA 9s ease-in-out infinite; }
+  .hero-aura-2 { animation: auraDriftB 11s ease-in-out 1s infinite; }
+  .hero-aura-3 { animation: auraDriftA 10s ease-in-out 2.5s infinite; }
+  .hero-aura-4 { animation: auraDriftB 12s ease-in-out 3.5s infinite; }
+  .hero-aura-5 { animation: auraDriftA 9.5s ease-in-out 1.8s infinite; }
+  .hero-aura-6 { animation: auraDriftB 11.5s ease-in-out 4s infinite; }
+
+  .hero-twinkle {
+    animation: starTwinkle 3.6s ease-in-out infinite;
+  }
+
+  .hero-delay-1 { animation-delay: 0.14s; }
+  .hero-delay-2 { animation-delay: 0.28s; }
+
+  .hero-delay-a { animation-delay: 0s; }
+  .hero-delay-b { animation-delay: 0.7s; }
+  .hero-delay-c { animation-delay: 1.4s; }
+  .hero-delay-d { animation-delay: 2.1s; }
+  .hero-delay-e { animation-delay: 2.8s; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-fade-up,
+    .hero-aura-1, .hero-aura-2, .hero-aura-3,
+    .hero-aura-4, .hero-aura-5, .hero-aura-6,
+    .hero-twinkle {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+  }

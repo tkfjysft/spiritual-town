@@ -1,6 +1,7 @@
 ---
 import * as Icons from 'lucide-astro';
 import LanguageSwitcher from '@/components/LanguageSwitcher.astro';
+import GNavi from '@/components/GNavi.astro';
 
 
 ////////言語切替
@@ -55,10 +56,23 @@ const navigationLinks = siteStructure.navigation.links.map((link, index) => ({
   }))
 }));
 
+
+//現在のページがトップページか判定
+const currentPathname = Astro.url.pathname;
+const isTopPage = currentPathname === '/' || currentPathname === '/jp/' || currentPathname === '/en/' || currentPathname === '/jp' || currentPathname === '/en';
+
 ---
 
-<nav class="fixed top-0 left-0 right-0 h-16 md:h-24 min-h-[64px] bg-white/80 backdrop-blur-md border-b border-slate-200/60 z-50">
-<div class="max-w-7xl mx-auto px-6 md:px-16 h-full px-4 flex items-center justify-between">
+<nav
+  id="global-nav"
+  data-is-top={isTopPage ? 'true' : 'false'}
+  class:list={[
+    "fixed top-0 left-0 right-0 h-16 md:h-24 min-h-[64px] bg-slate-50/90 z-50 transition-all duration-300 ease-out",
+    // トップページの初期状態だけ上に隠して透明にする
+    isTopPage ? "-translate-y-full opacity-0 pointer-events-none" : "translate-y-0 opacity-100"
+  ]}
+>
+<div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 h-full flex items-center justify-between">
     <a href={`${prefix}${siteStructure.navigation.links[0].url}`} class="flex items-center justify-center h-16 md:h-20 hover:opacity-80 transition-opacity">
         <img 
             src={`/images/${siteStructure.navigation.siteNameImage}`} 
@@ -71,89 +85,27 @@ const navigationLinks = siteStructure.navigation.links.map((link, index) => ({
         />
     </a>
 
-    {/* PC用グローバルナビゲーション */}
-    <div class="hidden lg:flex items-center gap-6">
-        {navigationLinks.map((link) => {
-            const IconComponent = Icons[link.icon as keyof typeof Icons];
-            const isExternal = link.url.startsWith('http');
-            const hasChildren = link.children && link.children.length > 0;
+    <GNavi />
 
-            // 1. ホーム用（labelが空の場合）
-            if (link.label === "") {
-                return (
-                    <a href={link.url}
-					class="flex items-center text-slate-600 hover:text-teal-800 transition-colors p-2"
-					aria-label="ホーム"
-					>
-                        {IconComponent && <IconComponent size={20} />}
-                    </a>
-                );
-            }
-
-            // 2. 子メニュー（ドロップダウン）がある場合
-            if (hasChildren) {
-                return (
-                    <div class="relative group py-2">
-                        <a 
-                            href={link.url}
-                            class="flex items-center gap-1 text-base font-medium text-slate-600 group-hover:text-teal-800 transition-colors cursor-pointer"
-							target={link.target} 
-          					rel={link.rel}
-                        >
-                            {IconComponent && <IconComponent size={18} />}
-                            {link.label}
-                            <Icons.ChevronDown size={14} class="transition-transform group-hover:rotate-180" />
-                        </a>
-                        
-                        {/* ドロップダウンメニュー（ホバーで表示） */}
-                        <div class="absolute top-full left-0 w-max bg-white/95 backdrop-blur-md border border-slate-200/80 rounded-xl shadow-lg py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-1 group-hover:translate-y-0">
-                            {link.children.map((child) => {
-                                const ChildIcon = Icons[child.icon as keyof typeof Icons];
-                                return (
-                                    <a 
-                                        href={child.url} 
-                                        class="flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-slate-600 hover:text-teal-800 hover:bg-teal-50/50 transition-colors"
-										target={child.target} 
-                  						rel={child.rel}
-                                    >
-                                        {ChildIcon && <ChildIcon size={16} />}
-                                        {child.label}
-                                    </a>
-                                );
-                            })}
-                        </div>
-                    </div>
-                );
-            }
-
-            // 3. 通常のリンク（掲載を申し込む、お問い合わせなど）
-            return (
-                <a 
-                    href={link.url} 
-                    class="flex items-center gap-1 text-base font-medium text-slate-600 hover:text-teal-800 transition-colors"
-                    target={isExternal ? "_blank" : undefined}
-                    rel={isExternal ? "noopener noreferrer" : undefined}
-                >
-                    {IconComponent && <IconComponent size={18} />}
-                    {link.label}
-                </a>
-            );
-        })}
-    </div>
-
-	<!-- ★ 言語切り替えスイッチ ★ -->
-	 <div class="hidden lg:block">
-    <LanguageSwitcher />
-	 </div>
-
-
-    <button id="menu-btn" class="lg:hidden p-2 text-slate-800" aria-label="メニューを開く">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
-        </svg>
-    </button>
 </div>
 </nav>
+
+
+<button
+  id="menu-btn"
+  type="button"
+  class:list={[
+    "lg:hidden fixed top-2.5 md:top-6 right-4 z-50 p-2.5 rounded-full text-slate-100 transition-colors",
+    isTopPage
+      ? "bg-amber-900 hover:bg-amber-500"
+      : "bg-amber-900 hover:bg-amber-500"
+  ]}
+  aria-label="メニューを開く"
+>
+  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+  </svg>
+</button>
 
 
 {/* モバイル用ドロワーメニュー */}
@@ -235,6 +187,10 @@ const navigationLinks = siteStructure.navigation.links.map((link, index) => ({
 	 </div>
 </div>
 
+
+
+
+
 <script>
     document.addEventListener('DOMContentLoaded', () => {
         const btn = document.getElementById('menu-btn');
@@ -256,4 +212,39 @@ const navigationLinks = siteStructure.navigation.links.map((link, index) => ({
             });
         });
     });
+</script>
+
+<script>
+  function initHeaderScroll() {
+    const nav = document.getElementById('global-nav');
+    if (!nav || nav.dataset.isTop !== 'true') return;
+
+    // ヒーローエリアの要素（id="hero-section" を付けた場合）を取得
+    const hero = document.getElementById('hero-section');
+
+    const toggleHeader = () => {
+      // ヒーローエリアがあればその高さの80%、なければ画面の高さ(window.innerHeight)の80%を基準にする
+      const baseHeight = hero ? hero.offsetHeight : window.innerHeight;
+      const threshold = baseHeight * 0.8;
+
+      if (window.scrollY > threshold) {
+        // 80%を超えたらヘッダーを表示
+        nav.classList.remove('-translate-y-full', 'opacity-0', 'pointer-events-none');
+        nav.classList.add('translate-y-0', 'opacity-100');
+      } else {
+        // 80%未満に戻ったらヘッダーを隠す
+        nav.classList.add('-translate-y-full', 'opacity-0', 'pointer-events-none');
+        nav.classList.remove('translate-y-0', 'opacity-100');
+      }
+    };
+
+    // ページ読み込み時とスクロール時に実行（passive: true でスクロール負荷を軽減）
+    toggleHeader();
+    window.addEventListener('scroll', toggleHeader, { passive: true });
+    window.addEventListener('resize', toggleHeader, { passive: true });
+  }
+
+  // Astroの通常読み込み & View Transitions（画面遷移）の両方に対応
+  initHeaderScroll();
+  document.addEventListener('astro:after-swap', initHeaderScroll);
 </script>

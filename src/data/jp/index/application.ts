@@ -30,7 +30,7 @@ export const applicationData: ApplicationData = {
     "line4": "サイトを",
     "line5": "ご登録ください"
   },
-  "heading": "占い・ヒーリングなどの<br>集客・宣伝なら！<br>掲載料・登録料<br class=\"block sm:hidden\">完全無料",
+  "heading": "占い・ヒーリングなどの<br class=\"block sm:hidden\">集客・宣伝なら！<br>掲載料・登録料<br class=\"block sm:hidden\">完全無料",
   "subHeading": "スピリチュアルタウンに<br class=\"block sm:hidden\">掲載するメリット",
   "benefits": [
     "無料であなたの活動・サイトを宣伝できる！",

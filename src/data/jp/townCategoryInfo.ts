@@ -37,7 +37,7 @@ const D_NAME = "カウンセリング番地";
 const E_NAME = "瞑想番地";
 
 export const townCategoryInfo: TownCategoryInfoData = {
-  "title": "街の案内所（スピリチュアル・癒やしのカテゴリ一覧）",
+  "title": "街の案内所<br class=\"block sm:hidden\" />（スピリチュアル・<br class=\"block sm:hidden\" />癒やしのカテゴリ一覧）",
   "subTitle": "占い、ヒーリング、ショップ、カウンセリング、瞑想など、あなたの目的にぴったりのジャンルやお店をここから見つけてみましょう。",
   "categories": [
     {

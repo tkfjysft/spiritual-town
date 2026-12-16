@@ -1,0 +1,127 @@
+---
+import * as Icons from 'lucide-astro';
+import LanguageSwitcher from '@/components/LanguageSwitcher.astro';
+
+////////言語切替
+import { getLangStaticPaths, getPageData } from '@/utils/i18nLoader';
+
+// （※コンポーネントなので getStaticPaths() は書かない）
+
+// ページファイルと【まったく同じ】データ取得
+const { lang, prefix, metaData, siteText, siteStructure, townCategoryInfo, newsDate, applicationData, spotsData, aboutData, privacyPolicyData, termsData,  drawData,  oraclecardsData } = await getPageData(Astro.url);
+
+
+////////言語切替
+
+// ★【重要】URLに prefix（例: /jp）が確実に含まれるようにするヘルパー関数
+const applyPrefix = (url: string) => {
+  // 外部サイトやハッシュはそのまま
+  if (!url || url.startsWith('http') || url.startsWith('//') || url.startsWith('#')) {
+    return url;
+  }
+
+  // ★すでにURL自体に /en/ や /jp/ が含まれている場合は、そのまま返す（重複防止）
+  if (url.startsWith('/en') || url.startsWith('/jp')) {
+    return url;
+  }
+
+  // それ以外（日本語環境で /about のようになっている場合など）は prefix を結合
+  if (prefix && !url.startsWith(prefix)) {
+    return `${prefix}${url.startsWith('/') ? '' : '/'}${url}`;
+  }
+  
+  return url;
+};
+
+
+// ナビゲーションリンクのラベル結合 & URLへのプレフィックス適用
+const navigationLinks = siteStructure.navigation.links.map((link, index) => ({
+  ...link,
+  // ★ ここでリンクのURLに prefix を適用
+  url: applyPrefix(link.url),
+  label: siteText.navigation?.links?.[index]?.label ?? '',
+  children: link.children?.map((child, childIndex) => ({
+    ...child,
+    // ★ 子メニューのURLにも prefix を適用
+    url: applyPrefix(child.url),
+    label: siteText.navigation?.links?.[index]?.children?.[childIndex]?.label ?? ''
+  }))
+}));
+---
+
+
+{/* PC用グローバルナビゲーション */}
+<div class="hidden lg:flex lg:flex-wrap xl:flex-nowrap items-center justify-end gap-x-6 gap-y-0 xl:gap-6 mx-8">
+    {navigationLinks.map((link) => {
+        const IconComponent = Icons[link.icon as keyof typeof Icons];
+        const isExternal = link.url.startsWith('http');
+        const hasChildren = link.children && link.children.length > 0;
+
+        // 1. ホーム用（labelが空の場合）
+        if (link.label === "") {
+            return (
+                <a
+                    href={link.url}
+                    class="flex items-center text-base font-bold text-amber-900 hover:text-amber-700 transition-colors p-1.5 shrink-0"
+                    aria-label="ホーム"
+                >
+                    {IconComponent && <IconComponent size={20} />}
+                </a>
+            );
+        }
+
+        // 2. 子メニュー（ドロップダウン）がある場合
+        if (hasChildren) {
+            return (
+                <div class="relative group py-1.5 shrink-0">
+                    <a
+                        href={link.url}
+                        class="flex items-center gap-1 text-base xl:text-base font-bold text-amber-900 group-hover:text-amber-700 transition-colors cursor-pointer whitespace-nowrap"
+                        target={link.target}
+                        rel={link.rel}
+                    >
+                        {IconComponent && <IconComponent size={18} />}
+                        {link.label}
+                        <Icons.ChevronDown size={14} class="transition-transform group-hover:rotate-180" />
+                    </a>
+
+                    {/* ドロップダウンメニュー（ホバーで表示） */}
+                    <div class="absolute top-full left-0 z-50 w-max bg-white/95 backdrop-blur-md border border-slate-200/80 rounded-xl shadow-lg py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-0.5 group-hover:translate-y-0">
+                        {link.children.map((child) => {
+                            const ChildIcon = Icons[child.icon as keyof typeof Icons];
+                            return (
+                                <a
+                                    href={child.url}
+                                    class="flex items-center gap-2 px-4 py-2.5 text-sm font-bold text-amber-900 hover:text-amber-700 hover:bg-teal-50/50 transition-colors"
+                                    target={child.target}
+                                    rel={child.rel}
+                                >
+                                    {ChildIcon && <ChildIcon size={16} />}
+                                    {child.label}
+                                </a>
+                            );
+                        })}
+                    </div>
+                </div>
+            );
+        }
+
+        // 3. 通常のリンク（掲載を申し込む、お問い合わせなど）
+        return (
+            <a
+                href={link.url}
+                class="flex items-center gap-1 text-base xl:text-base font-bold text-amber-900 hover:text-amber-700 transition-colors whitespace-nowrap shrink-0"
+                target={isExternal ? "_blank" : undefined}
+                rel={isExternal ? "noopener noreferrer" : undefined}
+            >
+                {IconComponent && <IconComponent size={18} />}
+                {link.label}
+            </a>
+        );
+    })}
+</div>
+
+	<!-- ★ 言語切り替えスイッチ ★ -->
+	 <div class="hidden lg:block">
+    <LanguageSwitcher />
+	 </div>

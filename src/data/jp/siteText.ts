@@ -15,6 +15,7 @@ export interface SiteText {
   langPrefix: string;
   titleJp: string;
   subtitle: string;
+  mainKeyword: string;
   description: string;
   contact: {
     tel: string;
@@ -33,6 +34,7 @@ export const siteText: SiteText = {
   langPrefix: "",
   titleJp: "スピリチュアルタウン",
   subtitle: "あなたの心に寄り添う、小さなお店が集まる街",
+  mainKeyword: "（占い・ヒーリング・カウンセリング・癒しのポータルサイト）",
   description: `
     人間関係の悩みや、日々のメンテナンスに疲れた心の癒やしを求めていませんか？<br class="block sm:hidden">
     「スピリチュアルタウン」は、厳選された占い・ヒーリング・カウンセリングの小さなお店やサロンが集まるポータルサイトです。
@@ -48,7 +50,8 @@ export const siteText: SiteText = {
         label: "街のマップ", 
         children: [
           { label: "街の案内所" },
-          { label: "街について" }
+          { label: "街について" },
+          { label: "掲載サイト一覧" }
         ]
       },
       { 
@@ -59,9 +62,9 @@ export const siteText: SiteText = {
       },
       { label: "ブログ" },
       {
-        label: "掲載を申し込む",
+        label: "お問い合わせ",
         children: [
-          { label: "お問い合わせ" }
+          { label: "掲載を申し込む" }
         ]
       }
     ]

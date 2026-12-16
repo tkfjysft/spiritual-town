@@ -19,7 +19,8 @@ export const siteText: SiteText = {
         label: "Town Map", 
         children: [
           { label: "Information Center" },
-          { label: "About Town" }
+          { label: "About Town" },
+          { label: "Sites" }
         ]
       },
       { 
@@ -30,9 +31,9 @@ export const siteText: SiteText = {
       },
       { label: "Blog" },
       {
-        label: "Apply for Listing",
+        label: "Contact Us",
         children: [
-          { label: "Contact Us" }
+          { label: "Apply for Listing" }
         ]
       }
     ]

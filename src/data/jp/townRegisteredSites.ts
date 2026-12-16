@@ -33,6 +33,27 @@ export const spotsData: TownRegisteredSitesData = {
     "spots": [
       {
         "isNew": "new",
+        "name": "星座占い",
+        "url": "https://monbit.sakura.ne.jp/seiza/",
+        "subtitle": "12星座の今日の運勢と順位が毎朝見られる星座占い",
+        "description": "自分の星座を選ぶだけで、今日の運勢と12星座の順位が見られます。恋愛・仕事・金運の項目別の運勢と、二人の相性も占えます。毎朝更新、登録はいりません。詳しい読み物の一部は有料ですが、今日の運勢と基本の占いは無料です。入力した内容は端末の中だけで計算し、外へ送りません。※最初にホーム画面追加の案内が出ますが、「閉じる」を押すと内容を閲覧できます。",
+        "tags": [
+          "星座占い",
+          "12星座占い",
+          "今日の運勢",
+          "無料占い",
+          "相性占い",
+          "占える項目",
+          "恋愛運",
+          "仕事運",
+          "金運",
+          "毎日更新",
+          "登録不要"
+        ],
+        "image": "monbit.sakura.ne.jp.seiza.avif"
+      },
+      {
+        "isNew": "new",
         "name": "数秘術占い",
         "url": "https://monbit.sakura.ne.jp/uranai/",
         "subtitle": "誕生日から数字を出す数秘術占い。今日の運勢も見られます。",

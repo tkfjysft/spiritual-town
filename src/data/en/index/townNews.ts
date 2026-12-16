@@ -12,11 +12,13 @@ export interface NewsItem {
 export interface TownNewsData {
   title: string;
   subtitle: string;
+  btnName: string;
   items: NewsItem[];
 }
 
 export const townNewsData: TownNewsData = {
   "title": "Town News & Recommended Spots",
   "subtitle": "Latest updates and featured listings",
+  "btnName": "View all sites",
   "items": []
 };

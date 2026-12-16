@@ -4,6 +4,8 @@ import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import BackToTop from '@/components/BackToTop.astro';
+import { Mail } from 'lucide-astro';
+
 
 // import metaData from '@/data/meta.json';
 
@@ -47,6 +49,8 @@ const matchedPage = metaData.pages[cleanPathWithoutSlash] || metaData.pages[clea
 const currentTitle = title || matchedPage?.title || metaData.defaultTitle;
 const currentDescription = description || matchedPage?.description || metaData.defaultDescription;
 
+console.log(cleanPath);
+
 ---
 
 <html lang={lang}>
@@ -74,25 +78,134 @@ const currentDescription = description || matchedPage?.description || metaData.d
     gtag('config', 'G-78JY0151Q0');
     </script>
   </head>
-  <body class="bg-slate-50 antialiased pt-16">
+  <body class="bg-slate-100 antialiased">
     <Header lang={lang} siteText={siteText} />
+
+
+
+    <main class=
+	{`${cleanPath === '/' ? 'mt-0' : 'mt-20 md:mt-30'}`}
+	>
 
     <!-- パンくずリスト -->
 <Breadcrumbs pageTitle={pageTitle} />
     <!-- パンくずリストここまで -->
 
-    <main>
       <slot />
     </main>
 
-    <div class="my-24 max-w-6xl mx-auto px-6 md:px-16">
+    <div class="max-w-[1360px] mx-auto my-30 px-5 sm:px-8 lg:px-12">
       <a 
         href={siteStructure.navigation.links[4]?.children?.[0]?.url || '#'} target="_blank" rel="noopener noreferrer"
-        class="flex items-center justify-center px-8 py-4 my-10 bg-pink-100 text-amber-900 font-bold rounded-full hover:bg-amber-300 transition-all shadow-md hover:shadow-lg"
-      >
-        {siteStructure.navigation.links[4]?.children?.[0]?.label || (lang === 'en' ? 'Contact' : 'お問い合わせ')}
+        class="flex items-center justify-center rounded-full border border-amber-900 bg-amber-50 px-7 py-5 text-lg font-bold text-amber-900 transition hover:text-amber-100 hover:bg-amber-700">
+        <Mail class="mr-1" />{siteStructure.navigation.links[4]?.children?.[0]?.label || (lang === 'en' ? 'Contact Us' : 'お問い合わせはこちら')}
       </a>
     </div>
+
+
+	<!-- Layout.astro の <footer> 直前に配置 -->
+<aside
+  aria-label="ライトワーカー・サロンオーナー様向け掲載案内"
+  class="w-full mx-auto bg-gradient-to-r from-amber-50/50 via-white to-amber-50/50 border-t border-amber-100/80"
+>
+  <div class="relative max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 py-8 sm:py-10">
+    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 lg:gap-8">
+      <!-- 左側：メッセージ＆3つのメリット -->
+      <div class="space-y-3 text-center lg:text-left max-w-3xl">
+        <span class="inline-block rounded-full bg-amber-100/90 px-3 py-1 text-xs font-bold tracking-wider text-amber-900">
+          ライトワーカー・ヒーラー・サロンオーナー様へ
+        </span>
+        <h2 class="text-lg sm:text-xl font-bold text-slate-800 leading-snug">
+          あなたのホームページを「スピリチュアルタウン」に無料掲載しませんか？
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+          掲載料は無料です。まだホームページをお持ちでない方や、リニューアルをご検討中の方への制作サポートも承っています。
+        </p>
+
+        <!-- 掲載メリット（3点） -->
+        <ul class="pt-1 flex flex-col sm:flex-row flex-wrap items-center lg:items-start justify-center lg:justify-start gap-2 sm:gap-3 text-xs sm:text-[13px] text-amber-950 font-medium">
+          <li class="inline-flex items-center gap-1.5 rounded-xl bg-amber-100/60 px-3 py-1.5">
+            <span class="inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-amber-900 text-[10px] font-bold text-white">1</span>
+            <span>無料であなたの活動・サイトを宣伝できる！</span>
+          </li>
+          <li class="inline-flex items-center gap-1.5 rounded-xl bg-amber-100/60 px-3 py-1.5">
+            <span class="inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-amber-900 text-[10px] font-bold text-white">2</span>
+            <span>被リンク効果で、あなたのWEBサイトのSEO評価が上がる！</span>
+          </li>
+          <li class="inline-flex items-center gap-1.5 rounded-xl bg-amber-100/60 px-3 py-1.5">
+            <span class="inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-amber-900 text-[10px] font-bold text-white">3</span>
+            <span>同じ志を持つライトワーカーと繋がれる・仲間が増える！</span>
+          </li>
+        </ul>
+      </div>
+
+<!-- 右側：ボタンエリア全体 -->
+<div class="flex flex-col items-center lg:items-end gap-3 shrink-0">
+  
+  <!-- 上段：無料掲載の詳細 ＆ 無料掲載の理由（横並び） -->
+  <div class="flex flex-col sm:flex-row items-center gap-3">
+    <a
+      href={siteStructure.navigation.links[4]?.url || '#'}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex items-center justify-center rounded-full bg-amber-200 px-6 py-3 text-sm font-bold text-amber-900 shadow-2xs transition hover:bg-amber-300 whitespace-nowrap"
+    >
+      無料掲載の詳細・お申し込み →
+    </a>
+    <a
+      href={`${prefix}/about/#freeReason`}
+      class="inline-flex items-center justify-center rounded-full border border-slate-200 bg-white/90 px-5 py-2.5 text-xs sm:text-sm font-medium text-slate-600 transition hover:border-amber-300 hover:text-amber-900 whitespace-nowrap"
+    >
+      <!-- 無料掲載の理由・HP制作について → -->
+      無料掲載の理由 →
+    </a>
+  </div>
+
+  <!-- 下段：掲載基準・注意事項（単独） -->
+  <button 
+    type="button"
+    onclick="document.getElementById('dialog-rules').showModal()"
+    class="list-none flex items-center justify-center cursor-pointer rounded-full border border-slate-200 bg-white/90 px-5 py-2.5 text-xs sm:text-sm font-medium text-slate-600 transition hover:border-amber-300 hover:text-amber-900 whitespace-nowrap"
+  >
+    掲載基準・注意事項 ▼
+  </button>
+  
+</div>
+	  
+    </div>
+  </div>
+</aside>
+
+
+<!-- 2. ダイアログ本体（画面のどこに置いてもOK） -->
+<dialog id="dialog-rules" class="rounded-2xl p-0 w-[95vw] max-w-2xl max-h-[80vh] m-auto backdrop:bg-slate-900/50">
+  <div class="p-6 overflow-y-auto">
+    <div class="flex justify-between items-center mb-4">
+      <h4 class="font-bold text-amber-900">掲載基準・注意事項</h4>
+      <button onclick="document.getElementById('dialog-rules').close()" class="p-2 text-slate-400 hover:text-slate-800">✕ 閉じる</button>
+    </div>
+    
+    <div class="text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
+      <p>安心してご利用いただけるサイトを維持するため、掲載に際しては事前確認を行います。以下に該当すると判断した場合は、掲載を見送らせていただきます。</p>
+      <ul class="list-disc pl-4 space-y-2">
+        <li>セキュリティ上の危険判定が出ているサイト、またはリダイレクト等の不審な仕組み・誘導・挙動があるサイト</li>
+        <li>過激・公序良俗に反する表現、違法性、詐欺・迷惑行為など閲覧者に不快感や不利益を与えるおそれがあるサイト</li>
+        <li>当サイトの基準にそぐわないサイト、または確認時点で内容・運営実態が十分に確認できないサイト</li>
+        <li>既存掲載サイトと構成・内容等が類似するサイト、または同一運営者様・同一ドメイン（サブドメイン・サブフォルダ含む）からの複数のお申し込み</li>
+        <li>その他、当サイトの運営方針上掲載不適切と判断したサイト</li>
+      </ul>
+
+      <p class="text-[11px] text-slate-500 pt-2 border-t mt-4">
+        ※不掲載となった場合の個別理由はお伝えしておりません。あらかじめご了承ください。<br>
+        ※掲載順序は予告・事前通知等せず変更させていただく場合がございます。<br>
+        ※掲載後であっても、上記の基準に該当すると判明した場合やリンク切れ・大幅な内容変更等の際は、予告・事前通知等せず掲載を取り下げさせていただく場合がございます。<br>
+        ※本掲載基準および注意事項は、予告なく変更・改定する場合がございます。
+      </p>
+    </div>
+  </div>
+</dialog>
+
+
 
     <Footer lang={lang} siteText={siteText} />
     <BackToTop />

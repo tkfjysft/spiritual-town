@@ -51,7 +51,8 @@ export const getSiteStructure = (langPrefix: string = "") => {
         icon: "Map",
         children: [
           { url: `/#categories`, icon: "LayoutGrid" },
-          { url: `/about`, icon: "Info" }
+          { url: `/about`, icon: "Info" },
+          { url: `/sites`, icon: "LayoutGrid" }
         ]
       },
       { 
@@ -64,17 +65,17 @@ export const getSiteStructure = (langPrefix: string = "") => {
       { url: `/blog`, icon: "PenTool" },
       {
 		// ★申込フォームURL
-        url: formUrls.application,
-        icon: "Send",
+        url: formUrls.contact, 
+        icon: "Mail",
         target: "_blank",
         rel: "noopener noreferrer",
         children: [
           { 
 			// ★お問い合わせフォームURL
-            url: formUrls.contact, 
-            icon: "Mail",
-            target: "_blank",
-            rel: "noopener noreferrer"
+			url: formUrls.application,
+			icon: "Send",
+			target: "_blank",
+			rel: "noopener noreferrer",
           }
         ]
       }

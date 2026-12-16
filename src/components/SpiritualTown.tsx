@@ -51,7 +51,7 @@ const SpiritualTown: React.FC<SpiritualTownProps> = ({ lang = 'jp', prefix = '' 
 
 
   return (
-    <div className="relative w-full h-auto overflow-hidden rounded-2xl select-none group/map">
+    <div className="relative w-full h-auto overflow-hidden select-none group/map">
       {/* マップ画像 */}
       <img 
         src="/images/town-map-mobile.avif" 
