@@ -87,6 +87,75 @@ console.log(cleanPath);
 	{`${cleanPath === '/' ? 'mt-0' : 'mt-20 md:mt-30'}`}
 	>
 
+
+<!-- 背景のアニメーション（円形オーラ6個＋星10個） -->
+<div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+<!-- 円形グラデーション（6個） -->
+<div class="hero-aura-1 absolute -top-24 left-[8%] h-80 w-80 rounded-full bg-purple-200/40 blur-3xl"></div>
+<div class="hero-aura-2 absolute top-12 right-[-10%] h-96 w-96 rounded-full bg-teal-100/35 blur-3xl"></div>
+<div class="hero-aura-3 absolute top-1/2 -left-24 h-80 w-80 rounded-full bg-pink-100/40 blur-3xl"></div>
+<div class="hero-aura-4 absolute top-[45%] -right-24 h-88 w-88 rounded-full bg-indigo-100/60 blur-3xl"></div>
+<div class="hero-aura-5 absolute -bottom-24 left-[22%] h-80 w-96 rounded-full bg-amber-100/30 blur-3xl"></div>
+<div class="hero-aura-6 absolute -bottom-28 right-[18%] h-72 w-80 rounded-full bg-purple-100/40 blur-3xl"></div>
+<!-- 星1〜10（スマホ・PC共通） -->
+<svg class="hero-twinkle hero-delay-a absolute top-10 left-[12%] h-4 w-4 text-purple-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hero-twinkle hero-delay-b absolute top-16 left-[30%] h-3 w-3 text-amber-300/85" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hero-twinkle hero-delay-c absolute top-14 right-[28%] h-4 w-4 text-teal-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hero-twinkle hero-delay-d absolute top-24 right-[11%] h-5 w-5 text-pink-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hero-twinkle hero-delay-e absolute top-[44%] left-[7%] h-3.5 w-3.5 text-indigo-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hero-twinkle hero-delay-b absolute top-[52%] right-[8%] h-3.5 w-3.5 text-amber-300/85" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hero-twinkle hero-delay-c absolute bottom-28 left-[14%] h-4 w-4 text-teal-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hero-twinkle hero-delay-a absolute bottom-36 left-[34%] h-3 w-3 text-purple-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hero-twinkle hero-delay-d absolute bottom-24 right-[25%] h-4 w-4 text-pink-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hero-twinkle hero-delay-e absolute bottom-14 right-[13%] h-5 w-5 text-amber-300/85" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<!-- 星11〜18（PC幅 md 以上で追加表示） -->
+<svg class="hidden md:block hero-twinkle hero-delay-c absolute top-8 left-[46%] h-3 w-3 text-pink-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hidden md:block hero-twinkle hero-delay-d absolute top-36 left-[21%] h-3.5 w-3.5 text-teal-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hidden md:block hero-twinkle hero-delay-a absolute top-40 right-[21%] h-3 w-3 text-purple-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hidden md:block hero-twinkle hero-delay-b absolute top-[64%] left-[12%] h-4 w-4 text-amber-300/85" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hidden md:block hero-twinkle hero-delay-e absolute top-[68%] right-[16%] h-3 w-3 text-indigo-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hidden md:block hero-twinkle hero-delay-c absolute bottom-12 left-[26%] h-3.5 w-3.5 text-pink-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hidden md:block hero-twinkle hero-delay-d absolute bottom-16 left-[52%] h-3 w-3 text-teal-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+<svg class="hidden md:block hero-twinkle hero-delay-a absolute bottom-36 right-[9%] h-3.5 w-3.5 text-purple-300/80" viewBox="0 0 24 24" fill="currentColor">
+	<path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+</svg>
+</div>
+
+
     <!-- パンくずリスト -->
 <Breadcrumbs pageTitle={pageTitle} />
     <!-- パンくずリストここまで -->
