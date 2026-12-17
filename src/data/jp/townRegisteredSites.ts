@@ -33,6 +33,24 @@ export const spotsData: TownRegisteredSitesData = {
     "spots": [
       {
         "isNew": "new",
+        "name": "幻龍 GENRYU",
+        "url": "https://genryuikemoto.com/",
+        "subtitle": "幻龍 GENRYU｜無料占いと自分の神社を育てる体験",
+        "description": "幻龍 GENRYUは、12星座ランキング、おみくじ、タロット、相性占いなどを登録なしで楽しめる占いサイトです。開運神社では、好みの守護尊を選び、お試し参拝で自分の境内を育てる体験もできます。占いは、毎日を楽しみながら自分の気持ちや行動を考えるきっかけとしてお使いください。",
+        "tags": [
+          "無料占い",
+          "登録不要",
+          "12星座占い",
+          "おみくじ",
+          "タロット占い",
+          "相性占い",
+          "開運神社",
+          "守護尊"
+        ],
+        "image": "genryuikemoto.com.avif"
+      },
+      {
+        "isNew": "new",
         "name": "星座占い",
         "url": "https://monbit.sakura.ne.jp/seiza/",
         "subtitle": "12星座の今日の運勢と順位が毎朝見られる星座占い",
