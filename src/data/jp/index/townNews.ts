@@ -21,6 +21,20 @@ export const townNewsData: TownNewsData = {
   "subtitle": "「スピリチュアルタウン」にご登録いただいた、今話題の素敵なおすすめウェブサイトをご紹介します。",
   "btnName": "すべての掲載サイトを見る",
   "items": [
+		{
+      "date": "2026/12/20",
+	  "siteName": "月夜の占い",
+      "description": "生年月日から運命数を読み解く無料占いサイト『月夜の占い』。一人の性格診断、二人の相性診断、タロット1枚引き・3枚引きがすべて無料・登録不要で使えます。相性の詳しい読みものはnoteでも公開中。",
+      "image": "/thum/yurumohu.com.uranai.home.html.avif",
+      "url": "https://yurumohu.com/uranai/home.html"
+    },
+	{
+      "date": "2026/12/20",
+	  "siteName": "京都タロット占い処 SONO園",
+      "description": "「連絡を待つか、自分から伝えるか」。京都タロット占い処 SONO園では、占い師の園（その）が78枚のタロットとルノルマンカードを使い、相手の気持ちとご自身の希望を一緒に整理します。恋愛・復縁から仕事や人間関係まで、対面と電話でご相談いただけます。最初の約5分の聞き取りは無料。鑑定は30分7,000円（税込）から。四条駅・烏丸駅22番出口から徒歩約4分。公式サイトで空き時間を確認し、Web予約できます。",
+      "image": "/thum/sonokyoto.com.avif",
+      "url": "https://sonokyoto.com/"
+    },	
 	{
       "date": "2026/12/18",
 	  "siteName": "as-is川越",
