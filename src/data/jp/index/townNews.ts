@@ -22,6 +22,13 @@ export const townNewsData: TownNewsData = {
   "btnName": "すべての掲載サイトを見る",
   "items": [
 		{
+      "date": "2026/12/21",
+	  "siteName": "Priere Light Works",
+      "description": "人の気持ちにはすぐ気づくのに、「あなたはどうしたい？」と聞かれると言葉につまる。そんなとき、今のご自身に何が起きているのでしょう。プリエールでは、心の癒しや人間関係のご相談から、ご自身の本質や才能、これからの生き方まで、未来側の視点から一緒に見つめていきます。",
+      "image": "/thum/prierehealingsalon.jp.avif",
+      "url": "https://www.prierehealingsalon.jp/"
+    },
+		{
       "date": "2026/12/20",
 	  "siteName": "月夜の占い",
       "description": "生年月日から運命数を読み解く無料占いサイト『月夜の占い』。一人の性格診断、二人の相性診断、タロット1枚引き・3枚引きがすべて無料・登録不要で使えます。相性の詳しい読みものはnoteでも公開中。",
