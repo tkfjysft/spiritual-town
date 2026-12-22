@@ -443,27 +443,6 @@ export const spotsData: TownRegisteredSitesData = {
     "bgGradient": "from-emerald-500 to-teal-600",
     "spots": [
       {
-        "isNew": "new",
-        "name": "Priere Light Works",
-        "url": "https://www.prierehealingsalon.jp/",
-        "subtitle": "愛着や心の傷の癒しから、自分らしい生き方へ｜プリエール",
-        "description": "人の気持ちにはすぐ気づくのに、「あなたはどうしたい？」と聞かれると言葉につまる。そんなとき、今のご自身に何が起きているのでしょう。プリエールでは、心の癒しや人間関係のご相談から、ご自身の本質や才能、これからの生き方まで、未来側の視点から一緒に見つめていきます。",
-        "tags": [
-          "愛着",
-          "心の癒し",
-          "心の傷",
-          "人間関係",
-          "生き方",
-          "自分らしい生き方",
-          "本質",
-          "才能開花",
-          "自分軸",
-          "自己理解",
-          "ヒーリング"
-        ],
-        "image": "prierehealingsalon.jp.avif"
-      },
-      {
         "isNew": "old",
         "name": "THEM 前島気功療法センター",
         "url": "https://them335.com/",
@@ -651,6 +630,27 @@ export const spotsData: TownRegisteredSitesData = {
     "description": "一人で抱えきれない深い悩みに寄り添い、解決への一歩を共に歩む専門家たちの街です。",
     "bgGradient": "from-rose-500 to-pink-600",
     "spots": [
+      {
+        "isNew": "new",
+        "name": "Priere Light Works",
+        "url": "https://ameblo.jp/followyourdreams45/",
+        "subtitle": "愛着や心の傷の癒しから、自分らしい生き方へ｜プリエール",
+        "description": "人の気持ちにはすぐ気づくのに、「あなたはどうしたい？」と聞かれると言葉につまる。そんなとき、今のご自身に何が起きているのでしょう。プリエールでは、心の癒しや人間関係のご相談から、ご自身の本質や才能、これからの生き方まで、未来側の視点から一緒に見つめていきます。",
+        "tags": [
+          "愛着",
+          "心の癒し",
+          "心の傷",
+          "人間関係",
+          "生き方",
+          "自分らしい生き方",
+          "本質",
+          "才能開花",
+          "自分軸",
+          "自己理解",
+          "ヒーリング"
+        ],
+        "image": "ameblo.jp.followyourdreams45.avif"
+      },
       {
         "isNew": "old",
         "name": "ろぉたすりっぷる",

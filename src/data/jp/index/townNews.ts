@@ -25,8 +25,8 @@ export const townNewsData: TownNewsData = {
       "date": "2026/12/21",
 	  "siteName": "Priere Light Works",
       "description": "人の気持ちにはすぐ気づくのに、「あなたはどうしたい？」と聞かれると言葉につまる。そんなとき、今のご自身に何が起きているのでしょう。プリエールでは、心の癒しや人間関係のご相談から、ご自身の本質や才能、これからの生き方まで、未来側の視点から一緒に見つめていきます。",
-      "image": "/thum/prierehealingsalon.jp.avif",
-      "url": "https://www.prierehealingsalon.jp/"
+      "image": "/thum/ameblo.jp.followyourdreams45.avif",
+      "url": "https://ameblo.jp/followyourdreams45/"
     },
 		{
       "date": "2026/12/20",
