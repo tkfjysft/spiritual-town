@@ -23,6 +23,7 @@ if (lang === 'en') {
 }
 ---
 
+<!--ローカルではURL末尾に「/」がつかない、リモートではURL末尾に「/」がつく -->
 <a 
   href={otherLangUrl == '/' ? `/` : `${otherLangUrl}`}
   class="flex items-center justify-center gap-1.5 text-base text-center font-bold px-3 py-1 rounded-full border border-amber-900 text-amber-100 bg-amber-900 hover:bg-amber-100 hover:text-amber-900 transition-all hover:border-amber-200 shadow-xs"
