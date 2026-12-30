@@ -32,6 +32,29 @@ export const spotsData: TownRegisteredSitesData = {
     "bgGradient": "from-purple-500 to-indigo-600",
     "spots": [
       {
+        "isNew": "old",
+        "name": "占いサロン 羅心盤 名古屋栄店",
+        "url": "https://rashinban.co.jp/shop/sakae/",
+        "subtitle": "名古屋・栄駅徒歩3分｜占いサロン 羅心盤 名古屋栄店",
+        "description": "名古屋・栄駅から徒歩3分の占いサロン「羅心盤 名古屋栄店」。落ち着いたプライベート空間で、経験豊富な占い師が一人ひとりのお悩みに寄り添います。恋愛・復縁・複雑恋愛・仕事・人間関係など、幅広いご相談に対応。オープンから7か月でGoogle口コミ650件を超え、Instagramでは20万回以上再生されたリールも。直近30日間のInstagram閲覧回数は18万回を超えています。初めての方もお気軽にご相談ください。WEB予約も受け付けています。",
+        "tags": [
+          "名古屋占い",
+          "栄占い",
+          "栄駅",
+          "愛知占い",
+          "恋愛相談",
+          "復縁相談",
+          "複雑恋愛",
+          "仕事相談",
+          "人間関係",
+          "プライベート空間",
+          "初めての方歓迎",
+          "WEB予約",
+          "占いサロン"
+        ],
+        "image": "rashinban.co.jp.shop.sakae.avif"
+      },
+      {
         "isNew": "new",
         "name": "月夜の占い",
         "url": "https://yurumohu.com/uranai/home.html",
