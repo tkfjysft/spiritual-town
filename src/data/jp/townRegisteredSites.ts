@@ -32,7 +32,29 @@ export const spotsData: TownRegisteredSitesData = {
     "bgGradient": "from-purple-500 to-indigo-600",
     "spots": [
       {
-        "isNew": "old",
+        "isNew": "new",
+        "name": "電話占い 月華堂",
+        "url": "https://uranai-gekkado.jp/",
+        "subtitle": "電話占い 月華堂｜恋愛・復縁・仕事のお悩みに",
+        "description": "電話占い「月華堂（げっかどう）」は、恋愛・復縁・仕事・人間関係などのお悩みを、全国どこからでも電話で相談できる占いサービスです。会員登録は無料で、鑑定は前払いポイント制。占い師のプロフィールや得意な相談、鑑定料金、待機状況をご確認のうえ、ご自身に合った先生をお選びいただけます。新規会員向け特典も実施しています。特典の条件・受付状況は公式サイトをご確認ください。",
+        "tags": [
+          "電話占い",
+          "全国対応",
+          "会員登録無料",
+          "前払い制",
+          "ポイント制",
+          "恋愛相談",
+          "復縁相談",
+          "仕事相談",
+          "人間関係",
+          "新規特典",
+          "初回特典",
+          "占い師が選べる"
+        ],
+        "image": "uranai-gekkado.jp.avif"
+      },
+      {
+        "isNew": "new",
         "name": "占いサロン 羅心盤 名古屋栄店",
         "url": "https://rashinban.co.jp/shop/sakae/",
         "subtitle": "名古屋・栄駅徒歩3分｜占いサロン 羅心盤 名古屋栄店",
@@ -265,7 +287,7 @@ export const spotsData: TownRegisteredSitesData = {
         "image": "cafegemini07.avif"
       },
       {
-        "isNew": "new",
+        "isNew": "old",
         "name": "luckyスマイルNico",
         "url": "https://luckysmile-nico.com/",
         "subtitle": "旭川の占い師 山中綾子（Nico）｜luckyスマイルNico",
