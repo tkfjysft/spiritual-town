@@ -41,7 +41,8 @@ export const siteText: SiteText = {
   subNavigation: {
     links: [
       { label: "Privacy Policy" },
-      { label: "Disclaimer" }
+      { label: "Disclaimer" },
+      { label: "Listing Criteria & Notes" }
     ]
   },
   copyright: "Spiritual Town. All rights reserved."

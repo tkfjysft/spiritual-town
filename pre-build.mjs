@@ -8,5 +8,5 @@ if (fs.existsSync(filePath)) {
   // langPrefix: "/jp" を langPrefix: "" に書き換える
   content = content.replace(/langPrefix:\s*["']\/jp["']/g, 'langPrefix: ""');
   fs.writeFileSync(filePath, content, 'utf8');
-  console.log('Pre-build: Updated langPrefix to "" in jp/siteText.ts');
+//   console.log('Pre-build: Updated langPrefix to "" in jp/siteText.ts');
 }

@@ -49,7 +49,7 @@ const matchedPage = metaData.pages[cleanPathWithoutSlash] || metaData.pages[clea
 const currentTitle = title || matchedPage?.title || metaData.defaultTitle;
 const currentDescription = description || matchedPage?.description || metaData.defaultDescription;
 
-console.log(cleanPath);
+// console.log('cleanPath === ' + cleanPath);
 
 ---
 
@@ -83,8 +83,9 @@ console.log(cleanPath);
 
 
 
+	<!-- トップページがローカルでは''(空白)、リモートでは'/'になる' -->
     <main class=
-	{`${cleanPath === '/' ? 'mt-0' : 'mt-20 md:mt-30'}`}
+	{`${cleanPath === '/' || cleanPath === ''  ? 'mt-0' : 'mt-20 md:mt-30'}`}
 	>
 
 
@@ -231,13 +232,12 @@ console.log(cleanPath);
   </div>
 
   <!-- 下段：掲載基準・注意事項（単独） -->
-  <button 
-    type="button"
-    onclick="document.getElementById('dialog-rules').showModal()"
-    class="list-none flex items-center justify-center cursor-pointer rounded-full border border-slate-200 bg-white/90 px-5 py-2.5 text-xs sm:text-sm font-medium text-slate-600 transition hover:border-amber-300 hover:text-amber-900 whitespace-nowrap"
-  >
-    掲載基準・注意事項 ▼
-  </button>
+    <a
+      href={`${prefix}/listingcriteria`}
+      class="inline-flex items-center justify-center rounded-full border border-slate-200 bg-white/90 px-5 py-2.5 text-xs sm:text-sm font-medium text-slate-600 transition hover:border-amber-300 hover:text-amber-900 whitespace-nowrap"
+    >
+    掲載基準・注意事項 →
+</a>
   
 </div>
 	  
@@ -247,7 +247,7 @@ console.log(cleanPath);
 
 
 <!-- 2. ダイアログ本体（画面のどこに置いてもOK） -->
-<dialog id="dialog-rules" class="rounded-2xl p-0 w-[95vw] max-w-2xl max-h-[80vh] m-auto backdrop:bg-slate-900/50">
+<!-- <dialog id="dialog-rules" class="rounded-2xl p-0 w-[95vw] max-w-2xl max-h-[80vh] m-auto backdrop:bg-slate-900/50">
   <div class="p-6 overflow-y-auto">
     <div class="flex justify-between items-center mb-4">
       <h4 class="font-bold text-amber-900">掲載基準・注意事項</h4>
@@ -272,7 +272,7 @@ console.log(cleanPath);
       </p>
     </div>
   </div>
-</dialog>
+</dialog> -->
 
 
 

@@ -22,7 +22,23 @@ const { lang, prefix, metaData, siteText, siteStructure, townCategoryInfo, newsD
 ---
 
 <Layout pageTitle={privacyPolicyData.pageTitle}>
-  <div class="max-w-4xl mx-auto px-6 md:px-16 py-16">
+
+
+  <article class="max-w-3xl mx-auto py-16 px-6 text-[#5c544d] leading-relaxed">
+    <h1 class="text-3xl font-serif text-[#4a423d] mb-10 text-center">{privacyPolicyData.heading}</h1>
+    
+    <div class="bg-white p-8 md:p-12 rounded-2xl border border-[#ece8e1] shadow-sm space-y-8">
+      {privacyPolicyData.sections.map((section) => (
+        <section>
+          <h2 class="text-xl font-bold text-[#4a423d] mb-4">{section.title}</h2>
+          <p>{section.content}</p>
+        </section>
+      ))}
+    </div>
+  </article>
+
+
+  <!-- <div class="max-w-4xl mx-auto px-6 md:px-16 py-16">
     <div class="bg-white p-8 sm:p-12 rounded-3xl border border-amber-200/60 shadow-sm text-[#4a423d] space-y-8">
       
       <h1 class="text-3xl font-serif font-bold text-center mb-10 text-amber-900">
@@ -43,5 +59,7 @@ const { lang, prefix, metaData, siteText, siteStructure, townCategoryInfo, newsD
       </div>
 
     </div>
-  </div>
+  </div> -->
+
+
 </Layout>

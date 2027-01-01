@@ -72,7 +72,8 @@ export const siteText: SiteText = {
   subNavigation: {
     links: [
       { label: "プライバシーポリシー" },
-      { label: "免責事項" }
+      { label: "免責事項" },
+      { label: "サイト掲載基準・注意事項" }
     ]
   },
   copyright: "Spiritual Town. All rights reserved."

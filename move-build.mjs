@@ -39,9 +39,9 @@ if (fs.existsSync(jpDir)) {
     fs.renameSync(srcPath, destPath);
   });
   fs.rmdirSync(jpDir);
-  console.log('Successfully moved contents of dist/jp to dist/');
+//   console.log('Successfully moved contents of dist/jp to dist/');
 }
 
 // 2. dist 内のファイル全体から "/jp" を "" に置換する
 replaceInFiles(distDir);
-console.log('Successfully replaced langPrefix "/jp" to "" in dist/');
+// console.log('Successfully replaced langPrefix "/jp" to "" in dist/');

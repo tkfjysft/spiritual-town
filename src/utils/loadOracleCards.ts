@@ -36,7 +36,7 @@ export async function fetchOracleCards(lang: 'jp' | 'en' = 'jp'): Promise<Oracle
 
     return parsed.data;
   } catch (error) {
-    console.error(`オラクルカードデータ(${lang})の取得に失敗しました:`, error);
+    // console.error(`オラクルカードデータ(${lang})の取得に失敗しました:`, error);
     return [];
   }
 }

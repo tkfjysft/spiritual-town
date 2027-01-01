@@ -31,11 +31,15 @@ const prefix = isEn
 
 	const spotsData = isEn
 	? (await import('@/data/en/townRegisteredSites')).spotsData
-	: (await import('@/data/jp/townRegisteredSites')).spotsData
+	: (await import('@/data/jp/townRegisteredSites')).spotsData;
 
 	const aboutData = isEn
 	? (await import('@/data/en/about/about')).aboutData
-	: (await import('@/data/jp/about/about')).aboutData
+	: (await import('@/data/jp/about/about')).aboutData;
+
+	const listingCriteriaData = isEn
+	? (await import('@/data/en/listingCriteria/listingCriteria')).listingCriteriaData
+	: (await import('@/data/jp/listingCriteria/listingCriteria')).listingCriteriaData;
 
 	const privacyPolicyData = isEn
     ? (await import('@/data/en/privacyPolicy/privacyPolicy')).privacyPolicyData
@@ -66,6 +70,7 @@ const prefix = isEn
 	spotsData, 
 	siteStructure, 
 	aboutData, 
+	listingCriteriaData,
 	privacyPolicyData,
 	termsData,
   	drawData,

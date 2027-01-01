@@ -33,6 +33,21 @@ export const spotsData: TownRegisteredSitesData = {
     "spots": [
       {
         "isNew": "new",
+        "name": "HASHKUJI",
+        "url": "https://hashkuji.com",
+        "subtitle": "未来のブロックで決まる、検証できるおみくじ「HASHKUJI」",
+        "description": "HASHKUJIは、未来のブロックで結果が決まるおみくじです。日参り籤は高速チェーンの未来ブロックで約15秒で確定（1回300円・3回780円・10回1,980円、消費は1日1回まで）。本殿籤はビットコインの未来ブロックで決まり、詳細な読み解きとシリアル番号入りの証明カード付きで1回1,000円です。日参り籤のチェーンは運営者運用で分散性がないことも明示しています。仕組みごと確かめられる籤をお探しの方へ。",
+        "tags": [
+          "おみくじ",
+          "オンラインおみくじ",
+          "ブロックチェーン",
+          "Web3",
+          "運試し"
+        ],
+        "image": "hashkuji.com.avif"
+      },
+      {
+        "isNew": "new",
         "name": "電話占い 月華堂",
         "url": "https://uranai-gekkado.jp/",
         "subtitle": "電話占い 月華堂｜恋愛・復縁・仕事のお悩みに",
